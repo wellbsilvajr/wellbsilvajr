@@ -2,7 +2,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="GitHub README bg.png">
   <source media="(prefers-color-scheme: light)" srcset="GitHub README bg.png">
   <img alt="José Wellington. Systems Analysis and Development at UNINASSAU, and FullStack Developer" src="assets/#.png" width="100%">
-</picture
+</picture>
 
 <!-- <p align="right"><sub><b>English</b> &nbsp;·&nbsp; <a href="https://github.com/wellbsilvajr/wellbsilvajr/blob/main/README.pt-BR.md">Português</a></sub></p> -->
 
