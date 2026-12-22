@@ -15,7 +15,7 @@ Most of what lives here started as something I wanted to understand by building 
 ### Tools
 
 <table>
-  <tr><td><b>Languages</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Languages</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; SQL &nbsp;/&nbsp; Python</td></tr>
   <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; Electron.js &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; Webhooks</td></tr>
   <tr><td><b>Databases</b></td><td>PostgreSQL</tr>
   <tr><td><b>Cloud</b></td><td>AWS</td></tr>
