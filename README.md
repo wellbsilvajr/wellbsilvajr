@@ -17,7 +17,7 @@ Most of what lives here started as something I wanted to understand by building 
 <table>
   <tr><td><b>Languages</b></td><td>HTML &nbsp;/&nbsp; CSS &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; SQL &nbsp;/&nbsp; Python</td></tr>
   <tr><td><b>Back-end</b></td><td>Node.js &nbsp;/&nbsp; Electron.js &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; Webhooks</td></tr>
-  <tr><td><b>Databases</b></td><td>PostgreSQL</tr>
+  <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; DynamoDB</tr>
   <tr><td><b>Cloud</b></td><td>AWS</td></tr>
   <tr><td><b>Tools</b></td><td>Figma &nbsp;/&nbsp; After Effects &nbsp;/&nbsp; LottieJSON &nbsp;/&nbsp; Visual Studio Code</td></tr>
   <tr><td><b>Version control</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
